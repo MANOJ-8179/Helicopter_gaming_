@@ -1,14 +1,14 @@
-# 🚁 Helicopter Game by Manojkumar
+# Helicopter Game by Manojkumar
 
 A smooth and fun **Helicopter Game** built using pure **HTML, CSS, and JavaScript** 🎮  
 Fly your helicopter through the red pillars without crashing — simple yet addictive gameplay!
 
-🎯 **Play it live here:**  
-👉 [https://manoj-8179.github.io/Helicopter_gaming_/](https://manoj-8179.github.io/Helicopter_gaming_/)
+ **Play it live here:**  
+ [https://manoj-8179.github.io/Helicopter_gaming_/](https://manoj-8179.github.io/Helicopter_gaming_/)
 
 ---
 
-## 🕹️ Gameplay Preview
+## Gameplay Preview
 
 ![Helicopter Game Screenshot](https://static.vecteezy.com/system/resources/previews/026/772/664/non_2x/helicopter-with-ai-generated-free-png.png)
 
@@ -17,18 +17,18 @@ Fly your helicopter through the red pillars without crashing — simple yet addi
 
 ---
 
-## ✨ Features
+##  Features
 
-- 🪶 **Smooth flight physics** (realistic gravity and lift)
-- 📱 **Responsive gameplay** (works on mobile and desktop)
-- 🖼️ **Real helicopter sprite** instead of a box
-- 🎯 **Score tracking** and **Game Over** screen
-- 🌄 **Beautiful background** with blur and glow effects
-- 🔁 **Play Again** button after losing
+-  **Smooth flight physics** (realistic gravity and lift)
+-  **Responsive gameplay** (works on mobile and desktop)
+-  **Real helicopter sprite** instead of a box
+-  **Score tracking** and **Game Over** screen
+-  **Beautiful background** with blur and glow effects
+-  **Play Again** button after losing
 
 ---
 
-## 🧠 Tech Stack
+##  Tech Stack
 
 | Technology | Purpose |
 |-------------|----------|
@@ -38,7 +38,7 @@ Fly your helicopter through the red pillars without crashing — simple yet addi
 
 ---
 
-## 🚀 How to Run Locally
+##  How to Run Locally
 
 1. Clone this repository:
    ```bash
